@@ -1,6 +1,8 @@
 'use strict';
-(()=>{const {$,reduce}=window.Henrik;
-const {burst,startMusic}=window.Henrik;
-function reveal(){startMusic();if(!$('story').hidden){$('mensaje').scrollIntoView({behavior:reduce?'instant':'smooth'});return}$('story').hidden=false;$('story').classList.add('reveal');burst();$('mensaje').scrollIntoView({behavior:reduce?'instant':'smooth'});$('story-title').focus({preventScroll:true})}
-$('enter').onclick=reveal;$('blow').onclick=()=>{$('cake').classList.add('out');$('wish').hidden=false;$('blow').disabled=true;burst()};$('celebrate').onclick=burst;
+(()=>{const {$,reduce,burst,startMusic}=window.Henrik;
+const screens=['inicio','albumStage','videoStage','wishStage'],titles=[null,'albumTitle','videoTitle','wishTitle'];let stage=0;
+function show(n){stage=Math.max(0,Math.min(screens.length-1,n));screens.forEach((id,i)=>{$(id).hidden=i!==stage;$(id).classList.remove('reveal')});$(screens[stage]).classList.add('reveal');document.body.dataset.stage=String(stage);$('stepLabel').textContent=String(stage+1).padStart(2,'0')+' / 04';$('journeyNav').hidden=stage===0;Array.from($('stepDots').children).forEach((el,i)=>el.classList.toggle('active',i===stage));$('goNext').textContent=stage===1?'Ver video →':stage===2?'Pedir un deseo →':'Volver al inicio ↻';if(stage===2){startMusic();$('music').classList.remove('min');$('minMusic').textContent='−';$('resumeVideo').hidden=!$('music').hidden;}if(stage===0&&!$('music').hidden)$('music').classList.add('min');window.scrollTo({top:0,behavior:reduce?'instant':'smooth'});if(titles[stage])$(titles[stage]).focus({preventScroll:true});}
+function begin(){startMusic();show(1);burst();}
+$('enter').onclick=begin;$('startText').onclick=begin;$('goBack').onclick=()=>show(stage-1);$('goNext').onclick=()=>show(stage===3?0:stage+1);$('resumeVideo').onclick=()=>{startMusic();$('music').classList.remove('min');$('resumeVideo').hidden=true;};$('closeMusic').addEventListener('click',()=>{if(stage===2)$('resumeVideo').hidden=false;});
+$('blow').onclick=()=>{$('cake').classList.add('out');$('wish').hidden=false;$('blow').disabled=true;burst()};$('celebrate').onclick=burst;document.body.dataset.stage='0';
 })();

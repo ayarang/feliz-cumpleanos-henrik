@@ -9,52 +9,46 @@
 <meta property="og:description" content="Una sorpresa hecha con recuerdos y buenos momentos.">
 <title>Feliz cumpleaños, Henrik Quispe Huaman</title>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/journey.css?v=2">
 </head>
 <body>
 <div class="bgfx" aria-hidden="true"></div>
 <div class="stars" id="stars" aria-hidden="true"></div>
-<header class="shell">
+<header class="shell" id="topbar">
   <div class="brand">Para Henrik</div>
-  <div class="topnote">Una sorpresa de cumpleaños</div>
+  <div class="topnote" id="stepLabel">01 / 04</div>
 </header>
 <main class="shell">
   <section class="hero" id="inicio">
     <div class="balloons" aria-hidden="true"><span>🎈</span><span>🎈</span><span>✨</span><span>🕯️</span><span>🎉</span></div>
     <div>
-      <div class="eyebrow">Hoy se celebra a alguien especial</div>
+      <div class="eyebrow">¡Hoy es tu cumpleaños!</div>
       <h1>Feliz<br><span>cumpleaños,</span><em>Henrik.</em></h1>
       <p class="fullname">Henrik Quispe Huaman</p>
-      <p class="lead">No quería que este día pasara como uno más. Así que reuní algunos recuerdos y les di un espacio bonito, para que al verlo te saque una sonrisa de verdad.</p>
+      <p class="lead">Un cumpleaños, nueve fotografías y un pequeño recorrido por algunos buenos momentos.</p>
       <div class="hero-actions">
-        <button id="enter" class="cake-button" aria-label="Tocar la torta para abrir la sorpresa">
+        <button id="enter" class="cake-button" aria-label="Iniciar la sorpresa de cumpleaños">
           <span class="cake-icon" aria-hidden="true"><span class="candles"><i></i><i></i><i></i></span><span class="top"></span><span class="body"></span></span>
         </button>
-        <div class="action-copy">Toca la torta ✦<small>Las velitas te están esperando.</small></div>
+        <button class="start-word" id="startText" type="button">Iniciar <span aria-hidden="true">→</span></button>
       </div>
     </div>
     <div class="photo-card">
       <div class="photo-wrap"><img src="assets/05.webp" alt="Henrik frente al mar" fetchpriority="high"></div>
-      <div class="photo-note">UN PEQUEÑO DETALLE<b>para ti.</b></div>
+      <div class="photo-note">HENRIK<b>¡Feliz cumpleaños!</b></div>
     </div>
   </section>
-  <div id="story" hidden>
-    <div class="divider"></div>
-    <section class="section message" id="mensaje">
-      <div class="message-photo"><img src="assets/02.webp" alt="Henrik con sus compañeros en la playa" loading="lazy"></div>
-      <div class="message-copy">
-        <div class="eyebrow">Un cumpleaños merece algo distinto</div>
-        <h2 id="story-title" tabindex="-1">Momentos que se quedan.</h2>
-        <p>Henrik, feliz cumpleaños. Entre salidas, clases, bromas y días normales, se van quedando momentos que al final valen bastante. Por eso salió esta idea: hacer algo sencillo, pero hecho con ganas, usando recuerdos que sí significan.</p>
-        <p>Que este nuevo año venga con buenas cosas, con calma cuando la necesites, con metas que se cumplan y con más momentos de esos que después uno recuerda con una sonrisa.</p>
-      </div>
-    </section>
-    <div class="divider"></div>
-    <section class="section">
-      <div class="eyebrow">Nueve fotos · un pequeño álbum</div>
-      <h2>Recuerdos para volver a mirar.</h2>
-      <p>Toca cualquier fotografía para verla completa.</p>
-      <div class="gallery" id="gallery"></div>
-    </section>
+  <section id="albumStage" class="journey-stage" hidden aria-labelledby="albumTitle">
+    <div class="stage-intro"><div class="eyebrow">02 · El álbum</div><h2 id="albumTitle" tabindex="-1">¿Te acuerdas?</h2><p>Entre clases, paseos y ocurrencias, aquí quedaron algunos momentos que merecen otra mirada.</p></div>
+    <div class="gallery" id="gallery"></div>
+    <p class="gallery-help">Toca cualquier fotografía para verla completa.</p>
+  </section>
+  <section id="videoStage" class="journey-stage video-stage" hidden aria-labelledby="videoTitle">
+    <div class="stage-intro"><div class="eyebrow">03 · Para escuchar</div><h2 id="videoTitle" tabindex="-1">¡Que suene Santuyuqmi!</h2><p>Porque un cumpleaños también merece su propia canción.</p></div>
+    <button id="resumeVideo" class="pill" type="button" hidden>Reproducir video ▶</button>
+  </section>
+  <section id="wishStage" class="journey-stage" hidden aria-labelledby="wishTitle">
+    <div class="stage-intro"><div class="eyebrow">04 · Un deseo</div><h2 id="wishTitle" tabindex="-1">Una última cosa…</h2></div>
     <section class="celebration" aria-labelledby="wish-title">
       <div class="cake-stage">
         <div class="cake" id="cake" aria-hidden="true">
@@ -70,22 +64,23 @@
         <p class="wish" id="wish" role="status" hidden>¡Que se cumpla! Y que este año te regale muchos momentos buenos.</p>
       </div>
     </section>
-    <section class="end">
-      <div class="eyebrow">Y por supuesto…</div>
-      <h2>¡Feliz cumpleaños,<br>Henrik!</h2>
-      <p>Que hoy la pases muy bien y que este detalle te saque aunque sea una sonrisa grande.</p>
-      <button class="pill" id="celebrate">Lanzar confeti ✦</button>
-    </section>
-  </div>
+
+    <section class="end"><h2>¡Feliz cumpleaños,<br>Henrik!</h2><p>Que este nuevo año venga con salud, buenos momentos y metas cumplidas. ¡Que la pases genial!</p><button class="pill" id="celebrate">Lanzar confeti ✦</button></section>
+  </section>
+  <aside class="music" id="music" hidden aria-label="Música de fondo"><div class="music-head"><span>♫ SANTUYUQMI</span><div><button id="minMusic" aria-label="Minimizar reproductor">−</button><button id="closeMusic" aria-label="Detener música">×</button></div></div><iframe id="player" title="Santuyuqmi — YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p>Si no suena, toca ▶. <a href="https://www.youtube.com/watch?v=SCYE218U6Ig&t=110s" target="_blank" rel="noopener noreferrer">Abrir en YouTube</a>.</p></aside>
+
+  <nav class="journey-nav" id="journeyNav" aria-label="Navegación de la tarjeta" hidden>
+    <button type="button" id="goBack" class="step-back">← Atrás</button>
+    <div class="step-dots" id="stepDots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <button type="button" id="goNext" class="step-next">Siguiente →</button>
+  </nav>
 </main>
-<footer class="shell">Hecho con aprecio en tu día</footer>
-<aside class="music" id="music" hidden aria-label="Música de fondo"><div class="music-head"><span>♫ SANTUYUQMI</span><div><button id="minMusic" aria-label="Minimizar reproductor">−</button><button id="closeMusic" aria-label="Detener música">×</button></div></div><iframe id="player" title="Santuyuqmi — YouTube" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe><p>Fragmento en bucle · 1:50–2:30 (provisional). Si no suena, toca ▶. <a href="https://www.youtube.com/watch?v=SCYE218U6Ig&t=110s" target="_blank" rel="noopener noreferrer">Abrir en YouTube</a>.</p></aside>
 <dialog id="lightbox"><div class="dialog-head"><span id="photo-count"></span><button class="close" id="closePhoto" aria-label="Cerrar fotografía">×</button></div><img id="bigPhoto" alt=""><div class="dialog-controls"><button class="navphoto" id="prev" aria-label="Foto anterior">‹</button><span id="photo-title"></span><button class="navphoto" id="next" aria-label="Foto siguiente">›</button></div></dialog>
 <div class="confetti" id="confetti" aria-hidden="true"></div>
 <script defer src="js/core.js"></script>
 <script defer src="js/effects.js"></script>
 <script defer src="js/gallery.js"></script>
 <script defer src="js/music.js"></script>
-<script defer src="js/app.js"></script>
+<script defer src="js/app.js?v=2"></script>
 </body>
 </html>
