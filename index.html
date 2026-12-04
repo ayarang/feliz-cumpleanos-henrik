@@ -1,225 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Una sorpresa especial para tu cumpleaños">
-    <title>¡Feliz Cumpleaños! 🎂</title>
-    
-    <!-- Fuentes -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-    
-    <!-- Iconos -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <!-- Estilos -->
-    <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#071125">
+<meta property="og:title" content="¡Feliz cumpleaños, Henrik!">
+<meta property="og:description" content="Una sorpresa hecha con recuerdos y buenos momentos.">
+<title>Feliz cumpleaños, Henrik Quispe Huaman</title>
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-    <!-- ===== NAVEGACIÓN ===== -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#inicio" class="logo">🌸 Dulce Día</a>
-            <button class="nav-toggle" aria-label="Abrir menú">
-                <span></span><span></span><span></span>
-            </button>
-            <ul class="nav-menu">
-                <li><a href="#inicio" class="nav-link">Inicio</a></li>
-                <li><a href="#dia" class="nav-link">El Día</a></li>
-                <li><a href="#amigas" class="nav-link">Amigas</a></li>
-                <li><a href="#confesiones" class="nav-link">Confesiones</a></li>
-                <li><a href="#vela" class="nav-link">Vela 🕯️</a></li>
-                <li><a href="#deseos" class="nav-link">Deseos</a></li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- ===== INICIO ===== -->
-    <section id="inicio" class="hero">
-        <div class="floating-flowers">
-            <span>🌸</span><span>🌷</span><span>🌼</span>
-            <span>🌸</span><span>🌷</span><span>🌼</span>
-        </div>
-        <div class="hero-content">
-            <h1 class="hero-title">¡Feliz Cumpleaños!</h1>
-            <p class="hero-subtitle">Hoy es tu día, y lo celebramos contigo 💕</p>
-            <a href="#dia" class="btn-primary">Comenzar la sorpresa</a>
-        </div>
+<div class="bgfx" aria-hidden="true"></div>
+<div class="stars" id="stars" aria-hidden="true"></div>
+<header class="shell">
+  <div class="brand">Para Henrik</div>
+  <div class="topnote">Una sorpresa de cumpleaños</div>
+</header>
+<main class="shell">
+  <section class="hero" id="inicio">
+    <div class="balloons" aria-hidden="true"><span>🎈</span><span>🎈</span><span>✨</span><span>🕯️</span><span>🎉</span></div>
+    <div>
+      <div class="eyebrow">Hoy se celebra a alguien especial</div>
+      <h1>Feliz<br><span>cumpleaños,</span><em>Henrik.</em></h1>
+      <p class="fullname">Henrik Quispe Huaman</p>
+      <p class="lead">No quería que este día pasara como uno más. Así que reuní algunos recuerdos y les di un espacio bonito, para que al verlo te saque una sonrisa de verdad.</p>
+      <div class="hero-actions">
+        <button id="enter" class="cake-button" aria-label="Tocar la torta para abrir la sorpresa">
+          <span class="cake-icon" aria-hidden="true"><span class="candles"><i></i><i></i><i></i></span><span class="top"></span><span class="body"></span></span>
+        </button>
+        <div class="action-copy">Toca la torta ✦<small>Las velitas te están esperando.</small></div>
+      </div>
+    </div>
+    <div class="photo-card">
+      <div class="photo-wrap"><img src="assets/05.webp" alt="Henrik frente al mar" fetchpriority="high"></div>
+      <div class="photo-note">UN PEQUEÑO DETALLE<b>para ti.</b></div>
+    </div>
+  </section>
+  <div id="story" hidden>
+    <div class="divider"></div>
+    <section class="section message" id="mensaje">
+      <div class="message-photo"><img src="assets/02.webp" alt="Henrik con sus compañeros en la playa" loading="lazy"></div>
+      <div class="message-copy">
+        <div class="eyebrow">Un cumpleaños merece algo distinto</div>
+        <h2 id="story-title" tabindex="-1">Momentos que se quedan.</h2>
+        <p>Henrik, feliz cumpleaños. Entre salidas, clases, bromas y días normales, se van quedando momentos que al final valen bastante. Por eso salió esta idea: hacer algo sencillo, pero hecho con ganas, usando recuerdos que sí significan.</p>
+        <p>Que este nuevo año venga con buenas cosas, con calma cuando la necesites, con metas que se cumplan y con más momentos de esos que después uno recuerda con una sonrisa.</p>
+      </div>
     </section>
-
-    <!-- ===== EL DÍA ===== -->
-    <section id="dia" class="section">
-        <div class="container">
-            <h2 class="section-title">Un día especial</h2>
-            <p class="section-subtitle">Momentos que marcan una vida</p>
-            
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-icon">🌅</div>
-                    <div class="timeline-content">
-                        <h3>La mañana</h3>
-                        <p>Un nuevo año de vida comienza con el sol de tu sonrisa.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-icon">☕</div>
-                    <div class="timeline-content">
-                        <h3>El primer café</h3>
-                        <p>Brindemos por todo lo que viene, taza por taza.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-icon">🎁</div>
-                    <div class="timeline-content">
-                        <h3>Los regalos</h3>
-                        <p>Porque mereces el mundo entero y más.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-icon">🌙</div>
-                    <div class="timeline-content">
-                        <h3>La noche</h3>
-                        <p>Cerramos el día con el corazón lleno de amor.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <div class="divider"></div>
+    <section class="section">
+      <div class="eyebrow">Nueve fotos · un pequeño álbum</div>
+      <h2>Recuerdos para volver a mirar.</h2>
+      <p>Toca cualquier fotografía para verla completa.</p>
+      <div class="gallery" id="gallery"></div>
     </section>
-
-    <!-- ===== FOTOS DE AMIGAS ===== -->
-    <section id="amigas" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Amigas del alma</h2>
-            <p class="section-subtitle">Las que siempre están, las que nunca fallan</p>
-            
-            <div class="gallery">
-                <div class="gallery-item">
-                    <img src="assets/img/amiga1.jpg" alt="Amiga 1" onerror="this.src='https://via.placeholder.com/300x400/FFE4E1/6B4423?text=Foto+1'">
-                    <div class="gallery-caption">
-                        <h4>Nombre</h4>
-                        <p>Una frase bonita</p>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="assets/img/amiga2.jpg" alt="Amiga 2" onerror="this.src='https://via.placeholder.com/300x400/FFF5E6/6B4423?text=Foto+2'">
-                    <div class="gallery-caption">
-                        <h4>Nombre</h4>
-                        <p>Una frase bonita</p>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="assets/img/amiga3.jpg" alt="Amiga 3" onerror="this.src='https://via.placeholder.com/300x400/FFB6C1/6B4423?text=Foto+3'">
-                    <div class="gallery-caption">
-                        <h4>Nombre</h4>
-                        <p>Una frase bonita</p>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="assets/img/amiga4.jpg" alt="Amiga 4" onerror="this.src='https://via.placeholder.com/300x400/F5DEB3/6B4423?text=Foto+4'">
-                    <div class="gallery-caption">
-                        <h4>Nombre</h4>
-                        <p>Una frase bonita</p>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="assets/img/amiga5.jpg" alt="Amiga 5" onerror="this.src='https://via.placeholder.com/300x400/FFE4E1/6B4423?text=Foto+5'">
-                    <div class="gallery-caption">
-                        <h4>Nombre</h4>
-                        <p>Una frase bonita</p>
-                    </div>
-                </div>
-                <div class="gallery-item">
-                    <img src="assets/img/amiga6.jpg" alt="Amiga 6" onerror="this.src='https://via.placeholder.com/300x400/FFF5E6/6B4423?text=Foto+6'">
-                    <div class="gallery-caption">
-                        <h4>Nombre</h4>
-                        <p>Una frase bonita</p>
-                    </div>
-                </div>
-            </div>
+    <section class="celebration" aria-labelledby="wish-title">
+      <div class="cake-stage">
+        <div class="cake" id="cake" aria-hidden="true">
+          <div class="candles"><div class="candle"><span class="flame"></span></div><div class="candle"><span class="flame"></span></div><div class="candle"><span class="flame"></span></div></div>
+          <div class="cake-top"></div><div class="cake-body">H Q</div><div class="plate"></div>
         </div>
+      </div>
+      <div>
+        <div class="eyebrow">Ahora sí</div>
+        <h2 id="wish-title">Toca la vela y pide un deseo.</h2>
+        <p>Porque un cumpleaños sin velitas no estaría completo.</p>
+        <button class="pill" id="blow">Soplar las velitas ✦</button>
+        <p class="wish" id="wish" role="status" hidden>¡Que se cumpla! Y que este año te regale muchos momentos buenos.</p>
+      </div>
     </section>
-
-    <!-- ===== CONFESIONES ===== -->
-    <section id="confesiones" class="section">
-        <div class="container">
-            <h2 class="section-title">Confesiones del corazón</h2>
-            <p class="section-subtitle">Palabras que siempre quise decirte</p>
-            
-            <div class="confessions">
-                <article class="confession-card">
-                    <i class="fas fa-quote-left confession-icon"></i>
-                    <p>"Siempre supe que serías esa persona que ilumina cada habitación en la que entra. Gracias por existir."</p>
-                    <span class="confession-author">— Con cariño</span>
-                </article>
-                <article class="confession-card">
-                    <i class="fas fa-heart confession-icon"></i>
-                    <p>"Eres de esas personas que hacen que el mundo sea un lugar más bonito solo con estar en él."</p>
-                    <span class="confession-author">— De todo corazón</span>
-                </article>
-                <article class="confession-card">
-                    <i class="fas fa-star confession-icon"></i>
-                    <p>"Nunca te lo dije, pero tu risa es mi sonido favorito. Que nunca deje de sonar."</p>
-                    <span class="confession-author">— Tu amiga</span>
-                </article>
-            </div>
-        </div>
+    <section class="end">
+      <div class="eyebrow">Y por supuesto…</div>
+      <h2>¡Feliz cumpleaños,<br>Henrik!</h2>
+      <p>Que hoy la pases muy bien y que este detalle te saque aunque sea una sonrisa grande.</p>
+      <button class="pill" id="celebrate">Lanzar confeti ✦</button>
     </section>
-
-    <!-- ===== VELA SORPRESA ===== -->
-    <section id="vela" class="section section-alt">
-        <div class="container">
-            <h2 class="section-title">Pide un deseo</h2>
-            <p class="section-subtitle">Sopla la vela... o haz click 💨</p>
-            
-            <div class="candle-scene">
-                <div class="cake">
-                    <div class="candle">
-                        <div class="flame" id="flame"></div>
-                        <div class="flame-glow"></div>
-                    </div>
-                    <div class="cake-top"></div>
-                    <div class="cake-body"></div>
-                </div>
-                <button class="btn-blow" id="blowBtn">
-                    <i class="fas fa-wind"></i> Soplar la vela
-                </button>
-                <p class="candle-message" id="candleMessage"></p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== DESEOS / LIBRO DE VISITAS ===== -->
-    <section id="deseos" class="section">
-        <div class="container">
-            <h2 class="section-title">Libro de deseos</h2>
-            <p class="section-subtitle">Deja tu mensaje para la cumpleañera</p>
-            
-            <form class="wish-form" id="wishForm">
-                <input type="text" id="wishName" placeholder="Tu nombre" required>
-                <textarea id="wishMessage" placeholder="Tu mensaje bonito..." rows="4" required></textarea>
-                <button type="submit" class="btn-primary">Enviar deseo ✨</button>
-            </form>
-            
-            <div class="wishes-list" id="wishesList">
-                <!-- Los deseos se cargan dinámicamente -->
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== FOOTER ===== -->
-    <footer class="footer">
-        <div class="container">
-            <p>Hecho con 💕 para alguien muy especial</p>
-            <p class="footer-small">© 2025 · Dulce Día</p>
-        </div>
-    </footer>
-
-    <!-- Confeti -->
-    <canvas id="confetti"></canvas>
-
-    <script src="js/script.js"></script>
+  </div>
+</main>
+<footer class="shell">Hecho con aprecio en tu día</footer>
+<aside class="music" id="music" hidden aria-label="Música de fondo"><div class="music-head"><span>♫ SANTUYUQMI</span><div><button id="minMusic" aria-label="Minimizar reproductor">−</button><button id="closeMusic" aria-label="Detener música">×</button></div></div><iframe id="player" title="Santuyuqmi — YouTube" allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe><p>Fragmento en bucle · 1:50–2:30 (provisional). Si no suena, toca ▶. <a href="https://www.youtube.com/watch?v=SCYE218U6Ig&t=110s" target="_blank" rel="noopener noreferrer">Abrir en YouTube</a>.</p></aside>
+<dialog id="lightbox"><div class="dialog-head"><span id="photo-count"></span><button class="close" id="closePhoto" aria-label="Cerrar fotografía">×</button></div><img id="bigPhoto" alt=""><div class="dialog-controls"><button class="navphoto" id="prev" aria-label="Foto anterior">‹</button><span id="photo-title"></span><button class="navphoto" id="next" aria-label="Foto siguiente">›</button></div></dialog>
+<div class="confetti" id="confetti" aria-hidden="true"></div>
+<script defer src="js/core.js"></script>
+<script defer src="js/effects.js"></script>
+<script defer src="js/gallery.js"></script>
+<script defer src="js/music.js"></script>
+<script defer src="js/app.js"></script>
 </body>
 </html>
