@@ -1,0 +1,7 @@
+'use strict';
+(()=>{const {$,reduce,burst}=window.Henrik;const cake=$('cake'),button=$('blow'),smoke=$('candleSmoke'),dialog=$('birthdaySurprise');let busy=false;
+function emit(){if(reduce)return;const flames=[...cake.querySelectorAll('.flame')];flames.forEach((flame,j)=>{const r=flame.getBoundingClientRect();for(let i=0;i<15;i++){const p=document.createElement('i');p.className='smoke-puff';p.style.cssText='--sx:'+(r.left+r.width/2)+'px;--sy:'+(r.top+r.height/2)+'px;--size:'+(25+i*3)+'px;--drift:'+((Math.random()-.5)*120+(j-1)*30)+'px;--rise:'+(100+i*11)+'px;--delay:'+(i*.047)+'s;--life:'+(1.6+Math.random())+'s';smoke.append(p);setTimeout(()=>p.remove(),3800)}})}
+function surprise(){if(busy||dialog.open)return;busy=true;emit();cake.classList.add('out');button.disabled=true;cake.setAttribute('aria-disabled','true');setTimeout(()=>{if($('wishStage').hidden){busy=false;return}dialog.showModal();$('wish').hidden=false;$('birthdayEnd').hidden=false;busy=false;},reduce?0:850)}
+function reset(){cake.classList.remove('out');button.disabled=false;cake.removeAttribute('aria-disabled');$('wish').hidden=true;$('birthdayEnd').hidden=true;busy=false}
+button.onclick=surprise;cake.onclick=surprise;cake.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();surprise()}});$('closeSurprise').onclick=()=>dialog.close();dialog.addEventListener('close',()=>{button.focus({preventScroll:true})});$('celebrate').onclick=()=>{reset();surprise()};window.Henrik.resetCelebration=reset;
+})();

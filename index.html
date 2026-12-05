@@ -10,6 +10,7 @@
 <title>Feliz cumpleaños, Henrik Quispe Huaman</title>
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/journey.css?v=3">
+<link rel="stylesheet" href="css/ocean-celebration.css?v=1">
 </head>
 <body>
 <div class="bgfx" aria-hidden="true"></div>
@@ -25,7 +26,13 @@
       <div class="eyebrow">¡Hoy es tu cumpleaños!</div>
       <h1>Feliz<br><span>cumpleaños,</span><em>Henrik.</em></h1>
       <p class="fullname">Henrik Quispe Huaman</p>
-      <p class="lead">Un pequeño recuerdo de los momentos compartidos.</p>
+      <article class="birthday-letter" aria-label="Unas palabras para Henrik">
+  <span class="letter-kicker">UN PEQUEÑO DETALLE PARA TI</span>
+  <p>Al verte, a veces me veo a mí mismo cuando era más joven: con muchas ganas de hacer las cosas, con ambición y con sueños por delante. La vida, con el tiempo, nos cambia un poco y a veces nos desvía del camino. Pero, pase lo que pase, nunca dejes de mirar al frente.</p>
+  <p>Eres joven y todavía tienes mucho por descubrir. Haz lo que te propongas con esmero, con disciplina y con esa pequeña obsesión por hacerlo cada vez mejor. Confía en tu propio esfuerzo, sin depender de la aprobación de nadie. No pierdas esas ganas de llegar más lejos.</p>
+  <p>Quizá no seamos amigos de toda la vida, pero creo que siempre vale la pena recordar los días importantes de las personas con quienes compartimos el camino. Por eso quise hacerte este pequeño detalle. Espero que te guste y que disfrutes mucho tu día.</p>
+  <p class="letter-last">¡Feliz cumpleaños, Henrik!</p>
+</article>
       <div class="hero-actions">
         <button id="enter" class="cake-button" aria-label="Iniciar la sorpresa de cumpleaños">
           <span class="cake-icon" aria-hidden="true"><span class="candles"><i></i><i></i><i></i></span><span class="top"></span><span class="body"></span></span>
@@ -50,7 +57,7 @@
     <div class="stage-intro"><div class="eyebrow">Un deseo</div><h2 id="wishTitle" tabindex="-1">Una última cosa…</h2></div>
     <section class="celebration" aria-labelledby="wish-title">
       <div class="cake-stage">
-        <div class="cake" id="cake" aria-hidden="true">
+        <div class="cake" id="cake" role="button" tabindex="0" aria-label="Apagar las velitas y pedir un deseo">
           <div class="candles"><div class="candle"><span class="flame"></span></div><div class="candle"><span class="flame"></span></div><div class="candle"><span class="flame"></span></div></div>
           <div class="cake-top"></div><div class="cake-body">H Q</div><div class="plate"></div>
         </div>
@@ -58,13 +65,13 @@
       <div>
         <div class="eyebrow">Ahora sí</div>
         <h2 id="wish-title">Toca la vela y pide un deseo.</h2>
-        <p>Porque un cumpleaños sin velitas no estaría completo.</p>
+        <p>Piensa en algo que de verdad quieras conseguir.</p>
         <button class="pill" id="blow">Soplar las velitas ✦</button>
         <p class="wish" id="wish" role="status" hidden>¡Que se cumpla! Y que este año te regale muchos momentos buenos.</p>
       </div>
     </section>
 
-    <section class="end"><h2>¡Feliz cumpleaños,<br>Henrik!</h2><p>Que este nuevo año venga con salud, buenos momentos y metas cumplidas. ¡Que la pases genial!</p><button class="pill" id="celebrate">Lanzar confeti ✦</button></section>
+    <section class="end birthday-end" id="birthdayEnd" hidden><p>Que tengas un gran año, Henrik.</p><button class="pill" id="celebrate">Volver a celebrar ✦</button></section>
   </section>
   <aside class="music" id="music" hidden aria-label="Música de fondo"><div class="music-head"><span>♫ SANTUYUQMI</span><div><button id="minMusic" aria-label="Minimizar reproductor">−</button><button id="closeMusic" aria-label="Detener música">×</button></div></div><iframe id="player" title="Santuyuqmi — YouTube" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><p>Si no suena, toca ▶. <a href="https://www.youtube.com/watch?v=SCYE218U6Ig&t=110s" target="_blank" rel="noopener noreferrer">Abrir en YouTube</a>.</p></aside>
 
@@ -75,11 +82,18 @@
   </nav>
 </main>
 <dialog id="lightbox"><div class="dialog-head"><span id="photo-count"></span><button class="close" id="closePhoto" aria-label="Cerrar fotografía">×</button></div><img id="bigPhoto" alt=""><div class="dialog-controls"><button class="navphoto" id="prev" aria-label="Foto anterior">‹</button><span id="photo-title"></span><button class="navphoto" id="next" aria-label="Foto siguiente">›</button></div></dialog>
+<div class="candle-smoke" id="candleSmoke" aria-hidden="true"></div>
+<dialog id="birthdaySurprise" class="birthday-surprise" aria-labelledby="surpriseTitle">
+  <div class="surprise-clouds" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <button class="surprise-close" id="closeSurprise" type="button" aria-label="Cerrar felicitación">×</button>
+  <div class="surprise-message"><span class="surprise-star" aria-hidden="true">✦</span><h2 id="surpriseTitle">¡Feliz cumpleaños,<em>Henrik!</em></h2><p>Sigue mirando al frente. Todavía tienes muchísimo por vivir y por conseguir.</p></div>
+</dialog>
 <div class="confetti" id="confetti" aria-hidden="true"></div>
 <script defer src="js/core.js"></script>
 <script defer src="js/effects.js"></script>
 <script defer src="js/gallery.js?v=3"></script>
 <script defer src="js/music.js"></script>
-<script defer src="js/app.js?v=3"></script>
+<script defer src="js/celebration.js?v=1"></script>
+<script defer src="js/app.js?v=4"></script>
 </body>
 </html>
