@@ -36,3 +36,16 @@ body[data-stage="2"] .music-head{font-size:11px;padding:0}
 @media(max-width:850px){.cover-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}.cover-center{grid-column:1/-1;grid-row:1}.cover-left{grid-column:1;grid-row:2}.cover-right{grid-column:2;grid-row:2}#inicio .cover-center .photo-card{width:min(76vw,365px)}.cover-note{font-size:14px}.palm{width:150px}}
 @media(max-width:480px){#inicio.hero{min-height:0;padding-top:10px;gap:14px}#inicio .cover-heading h1{font-size:clamp(36px,10vw,52px)}#inicio .cover-heading h1 em{display:block}.cover-layout{grid-template-columns:1fr;gap:12px}.cover-center{grid-column:1;grid-row:1}.cover-left,.cover-right{grid-column:1;grid-row:auto}.cover-note{padding:17px 19px;line-height:1.65}.cover-note .letter-kicker{margin-bottom:8px}#inicio .cover-center .photo-card{width:min(78vw,310px)}.palm{opacity:.45;width:110px}.tropical-balloons i{opacity:.5}}
 @media(prefers-reduced-motion:reduce){.surprise-balloons i{animation:none;opacity:.6;bottom:12%}.surprise-sparkles i{animation:none;opacity:.45}}
+
+/* Un cierre poético, legible en cualquier pantalla. */
+dialog.birthday-surprise[open]{overflow-y:auto;align-items:center;padding-top:max(54px,env(safe-area-inset-top));padding-bottom:30px}
+.birthday-surprise .surprise-message{max-width:950px}
+.birthday-surprise .surprise-star{font-size:clamp(25px,4vw,48px)}
+.birthday-surprise .surprise-message h2{font-size:clamp(46px,7.3vw,98px);margin:6px 0 22px}
+.final-verse{width:min(100%,680px);margin:0 auto;display:grid;gap:13px;padding:clamp(14px,2.5vw,26px);border-radius:24px;background:linear-gradient(150deg,#071c3590,#071b3099);border:1px solid #a1dfff35;box-shadow:0 12px 50px #020a1950}
+.final-verse p{font-size:clamp(15px,1.65vw,19px);line-height:1.55;animation:verse-arrive .8s ease both}
+.final-verse p:nth-child(1){animation-delay:.6s}.final-verse p:nth-child(2){animation-delay:1s}.final-verse p:nth-child(3){animation-delay:1.4s}.final-verse p:nth-child(4){animation-delay:1.8s}
+.final-verse .final-signoff{font:italic clamp(17px,2vw,23px)/1.5 Georgia,serif;color:#b8efff;margin-top:3px}
+@keyframes verse-arrive{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:480px){.birthday-surprise .surprise-message h2{font-size:clamp(42px,10vw,65px);margin-bottom:14px}.final-verse{gap:9px;padding:15px}.final-verse p{font-size:14px}.final-verse .final-signoff{font-size:16px}.birthday-surprise .surprise-message{margin:auto}}
+@media(prefers-reduced-motion:reduce){.final-verse p{animation:none!important}}
