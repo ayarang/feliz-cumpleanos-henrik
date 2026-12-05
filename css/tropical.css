@@ -49,3 +49,9 @@ dialog.birthday-surprise[open]{overflow-y:auto;align-items:center;padding-top:ma
 @keyframes verse-arrive{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:480px){.birthday-surprise .surprise-message h2{font-size:clamp(42px,10vw,65px);margin-bottom:14px}.final-verse{gap:9px;padding:15px}.final-verse p{font-size:14px}.final-verse .final-signoff{font-size:16px}.birthday-surprise .surprise-message{margin:auto}}
 @media(prefers-reduced-motion:reduce){.final-verse p{animation:none!important}}
+
+/* Dedicatoria de sistemas, acentos de código sin perder calidez. */
+.final-verse{gap:11px}.final-verse p{font-size:clamp(14px,1.5vw,18px);line-height:1.55}.final-verse p:nth-child(5){animation-delay:2.2s}
+.final-verse code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;color:#9ce7ff;font-size:.92em;font-weight:650;background:#64c6ff12;border-radius:4px;padding:.08em .22em}
+.code-blessing{display:inline-block;margin-top:10px;font:normal 600 clamp(11px,1.8vw,17px)/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;color:#91e9d3;letter-spacing:-.02em}
+@media(max-width:480px){.final-verse{gap:8px}.final-verse p{font-size:13.5px}.final-verse .final-signoff{font-size:16px}.birthday-surprise .surprise-message h2{font-size:clamp(40px,10vw,62px)}}
